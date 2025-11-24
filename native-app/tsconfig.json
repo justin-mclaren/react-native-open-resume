@@ -1,0 +1,27 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "baseUrl": "./",
+    "strict": true,
+    "types": ["nativewind/types", "jest"],
+    "paths": {
+      "native-app/*": ["./*"],
+      "lib/*": ["../src/app/lib/*"],
+      "components/*": ["../src/app/components/*"]
+    }
+  },
+  "include": [
+    "./app",
+    "./features",
+    "./providers",
+    "./state",
+    "./lib",
+    "./types",
+    "./metro.config.js",
+    "./babel.config.js",
+    "expo-env.d.ts",
+    "./jest.setup.ts",
+    "./**/__tests__/**/*"
+  ]
+}
