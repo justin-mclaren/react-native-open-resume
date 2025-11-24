@@ -33,3 +33,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# expo native app
+/native-app/.expo
+/native-app/node_modules
+/native-app/.expo-shared
+
+# binary assets removed for GitHub sync
+/public/fonts/*.ttf
+/public/resume-example/
+/public/assets/
+/native-app/assets/
